@@ -1,0 +1,86 @@
+[
+{
+    "nome": "karatê",
+    "descrição": "É um estilo de arte marcial que significa mãos vazias", 
+    "data_criacao": 1921,
+    "link":"https://pt.wikipedia.org/wiki/Carat%C3%AA"
+},
+{
+    "nome": "Kung-fu",
+    "descrição": "É um estilo de artes marciais chinesas, com origens históricas e filosóficas..", 
+    "data_criacao": 1949,
+    "link":"https://pt.wikipedia.org/wiki/Artes_marciais_chinesas"
+},
+{
+    "nome": "Judô",
+    "descrição": "Arte marcial japonesa e esporte olímpico, focado em arremessos e imobilizações.",
+    "data_criacao": 1882,
+    "link": "https://pt.wikipedia.org/wiki/Jud%C3%B4"
+},
+{
+    "nome": "Jiu-Jitsu Brasileiro",
+    "descrição": "Arte marcial focada em luta de chão, desenvolvida pela família Gracie no início do século XX.",
+    "data_criacao": 1925,
+    "link": "https://pt.wikipedia.org/wiki/Jiu-j%C3%ADtsu_brasileiro"
+},
+{
+    "nome": "Taekwondo",
+    "descrição": "Arte marcial coreana conhecida por suas técnicas de chutes altos e rápidos.",
+    "data_criacao": 1955,
+    "link": "https://pt.wikipedia.org/wiki/Taekwondo"
+},
+{
+    "nome": "Krav Maga",
+    "descrição": "Sistema de combate e autodefesa desenvolvido para as Forças de Defesa de Israel (IDF).",
+    "data_criacao": 1948,
+    "link": "https://pt.wikipedia.org/wiki/Krav_Mag%C3%A1"
+},
+{
+    "nome": "Muay Thai",
+    "descrição": "Arte marcial tailandesa conhecida como 'a arte das oito armas', pois utiliza punhos, cotovelos, joelhos e canelas.",
+    "data_criacao": 1921,
+    "link": "https://pt.wikipedia.org/wiki/Muay_thai"
+},
+{
+    "nome": "Aikido",
+    "descrição": "Arte marcial japonesa moderna desenvolvida por Morihei Ueshiba, focada em harmonizar-se com o movimento do oponente para controlá-lo.",
+    "data_criacao": 1920,
+    "link": "https://pt.wikipedia.org/wiki/Aiquid%C3%B4"
+},
+{
+    "nome": "Capoeira",
+    "descrição": "Expressão cultural afro-brasileira que mistura arte marcial, esporte, cultura popular e música. Desenvolvida por escravos africanos no Brasil.",
+    "data_criacao": 1700,
+    "link": "https://pt.wikipedia.org/wiki/Capoeira"
+},
+{
+    "nome": "Wing Chun",
+    "descrição": "Estilo de Kung Fu do sul da China, especializado em combate a curta distância e popularizado por Ip Man.",
+    "data_criacao": 1700,
+    "link": "https://pt.wikipedia.org/wiki/Wing_Chun"
+},
+{
+    "nome": "Boxe",
+    "descrição": "Esporte de combate e arte marcial que usa os punhos para ataque e defesa. Conhecido por sua ênfase em jogo de pernas, esquivas e socos potentes.",
+    "data_criacao": 1867,
+    "link": "https://pt.wikipedia.org/wiki/Boxe"
+},
+{
+    "nome": "Hapkido",
+    "descrição": "Arte marcial coreana de defesa pessoal que utiliza uma vasta gama de técnicas, incluindo chutes, socos, torções, arremessos e armas.",
+    "data_criacao": 1945,
+    "link": "https://pt.wikipedia.org/wiki/Hapkido"
+},
+{
+    "nome": "Savate",
+    "descrição": "Arte marcial francesa também conhecida como boxe francês, que utiliza tanto as mãos quanto os pés como armas. Caracteriza-se pelo uso de sapatos.",
+    "data_criacao": 1820,
+    "link": "https://pt.wikipedia.org/wiki/Savate"
+},
+{
+    "nome": "Sambo",
+    "descrição": "Arte marcial e esporte de combate russo desenvolvido na União Soviética. Seu nome é um acrônimo para 'autodefesa sem armas'.",
+    "data_criacao": 1920,
+    "link": "https://pt.wikipedia.org/wiki/Sambo"
+}
+]
